@@ -1,0 +1,43 @@
+Feature,Data_Type,Missing_Percentage,Unique_Values,Initial_Decision
+RATE_INTEREST_PRIVILEGED,float64,99.64,25,Review - Very high missingness
+RATE_INTEREST_PRIMARY,float64,99.64,148,Review - Very high missingness
+AMT_DOWN_PAYMENT,float64,53.64,29278,Review - High missingness
+RATE_DOWN_PAYMENT,float64,53.64,207033,Review - High missingness
+DAYS_FIRST_DUE,float64,40.3,2892,Review - Moderate missingness
+DAYS_LAST_DUE,float64,40.3,2873,Review - Moderate missingness
+DAYS_TERMINATION,float64,40.3,2830,Review - Moderate missingness
+DAYS_LAST_DUE_1ST_VERSION,float64,40.3,4605,Review - Moderate missingness
+DAYS_FIRST_DRAWING,float64,40.3,2838,Review - Moderate missingness
+NFLAG_INSURED_ON_APPROVAL,float64,40.3,2,Review - Moderate missingness
+AMT_GOODS_PRICE,float64,23.08,93885,Retain candidate
+CNT_PAYMENT,float64,22.29,49,Retain candidate
+AMT_ANNUITY,float64,22.29,357959,Retain candidate
+AMT_APPLICATION,float64,0.0,93885,Retain candidate
+NAME_CONTRACT_TYPE,object,0.0,4,Retain candidate
+SK_ID_CURR,int64,0.0,338857,Keep - Important identifier/target
+SK_ID_PREV,int64,0.0,1670214,Keep - Important identifier/target
+AMT_CREDIT,float64,0.0,86803,Retain candidate
+HOUR_APPR_PROCESS_START,int64,0.0,24,Retain candidate
+WEEKDAY_APPR_PROCESS_START,object,0.0,7,Retain candidate
+NAME_PAYMENT_TYPE,object,0.0,4,Retain candidate
+NFLAG_LAST_APPL_IN_DAY,int64,0.0,2,Retain candidate
+FLAG_LAST_APPL_PER_CONTRACT,object,0.0,2,Retain candidate
+NAME_CASH_LOAN_PURPOSE,object,0.0,25,Retain candidate
+NAME_CONTRACT_STATUS,object,0.0,4,Retain candidate
+DAYS_DECISION,int64,0.0,2922,Retain candidate
+CHANNEL_TYPE,object,0.0,8,Retain candidate
+NAME_PRODUCT_TYPE,object,0.0,3,Retain candidate
+NAME_PORTFOLIO,object,0.0,5,Retain candidate
+NAME_GOODS_CATEGORY,object,0.0,28,Retain candidate
+NAME_CLIENT_TYPE,object,0.0,4,Retain candidate
+NAME_TYPE_SUITE,object,0.0,8,Retain candidate
+CODE_REJECT_REASON,object,0.0,9,Retain candidate
+NAME_YIELD_GROUP,object,0.0,5,Retain candidate
+PRODUCT_COMBINATION,object,0.0,18,Retain candidate
+SELLERPLACE_AREA,int64,0.0,2097,Retain candidate
+NAME_SELLER_INDUSTRY,object,0.0,11,Retain candidate
+NEGATIVE_DOWN_PAYMENT_FLAG,int64,0.0,2,Retain candidate
+ZERO_CREDIT_FLAG,int64,0.0,2,Retain candidate
+AMT_APPLICATION_OUTLIER_FLAG,int64,0.0,2,Retain candidate
+AMT_CREDIT_OUTLIER_FLAG,int64,0.0,2,Retain candidate
+AMT_ANNUITY_OUTLIER_FLAG,int64,0.0,2,Retain candidate

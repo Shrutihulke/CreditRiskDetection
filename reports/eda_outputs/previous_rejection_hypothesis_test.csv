@@ -1,0 +1,2 @@
+test,H0,H1,statistic,p_value,group0_mean,group1_mean,interpretation
+Previous loan rejection vs current default (Chi-square),Previous loan rejection history and current default are independent,Previous loan rejection history and current default are associated,921.8298926672244,1.763303206463472e-202,7.073174567395145,10.32165433625142,Statistically significant association detected

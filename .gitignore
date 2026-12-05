@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Large datasets
+checkdata/
+data/
+*.parquet
+*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Intermediate EDA outputs
+reports/eda_outputs/*.csv
+!reports/eda_outputs/hypothesis_test_results.csv
+!reports/eda_outputs/previous_rejection_hypothesis_test.csv
+reports/eda_outputs/plots/
+
+# Presentation chart images (embedded in PPTX)
+presentation/*.png
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+plots/

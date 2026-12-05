@@ -1,0 +1,4 @@
+test,H0,H1,statistic,p_value,group0_mean,group1_mean,interpretation
+Income mean: TARGET 0 vs TARGET 1 (Welch t-test),Mean income is equal across TARGET groups,Mean income differs across TARGET groups,0.7306653940270041,0.464990427440257,169077.72226581787,165611.76090634443,Insufficient evidence of a difference
+Gender vs TARGET (Chi-square independence),Gender and TARGET are independent,Gender and TARGET are associated,920.7913340361749,1.1290217848908289e-200,,,Association detected
+Education vs TARGET (Chi-square independence),Education and TARGET are independent,Education and TARGET are associated,1019.2131873088356,2.4476812052198174e-219,,,Association detected
